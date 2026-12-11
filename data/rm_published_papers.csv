@@ -1,2 +1,4 @@
 published_papers
 ID,タイトル(英語),タイトル(日本語),著者(英語),著者(日本語),誌名(英語),誌名(日本語),出版年月,DOI,主要な業績かどうか
+paper-2026-jmicro-dfag030,"Vogel spiral-based tilt-scan averaging approach for robust and efficient diffraction contrast suppression in DPC STEM",,"Ayumu Oyaizu, Satoko Toyama, Takehito Seki, Naoya Shibata",,Microscopy,,2026-06,10.1093/jmicro/dfag030,false
+paper-2026-jmicro-dfag026,"In situ biasing DPC STEM observation of GaAs p–n junction",,"Satoko Toyama, Yoshifumi Kojima, Ayumu Oyaizu, Hirokazu Sasaki, Takehito Seki, Naoya Shibata",,Microscopy,,2026-05,10.1093/jmicro/dfag026,false
