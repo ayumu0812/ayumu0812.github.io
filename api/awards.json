@@ -1,5 +1,15 @@
 [
   {
+    "id": "award2",
+    "title": "優秀口頭発表賞",
+    "titleJa": "優秀口頭発表賞",
+    "awarder": "日本顕微鏡学会　第82回学術講演会",
+    "awarderJa": "日本顕微鏡学会　第82回学術講演会",
+    "year": "2026",
+    "month": "05",
+    "isMainWork": false
+  },
+  {
     "id": "award1",
     "title": "優秀口頭発表賞",
     "titleJa": "優秀口頭発表賞",
