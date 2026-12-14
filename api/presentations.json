@@ -28,6 +28,20 @@
     "isInvited": false
   },
   {
+    "id": "presentation-9",
+    "title": "Tilt-scan averaged DPC STEMを用いたGaN中転位電荷観察",
+    "titleJa": "Tilt-scan averaged DPC STEMを用いたGaN中転位電荷観察",
+    "speakers": "小柳津歩夢, 遠山慧子, 関岳人, 柴田直哉",
+    "speakersJa": "小柳津歩夢, 遠山慧子, 関岳人, 柴田直哉",
+    "conference": "日本顕微鏡学会　第82回学術講演会",
+    "conferenceJa": "日本顕微鏡学会　第82回学術講演会",
+    "date": "2026-05",
+    "year": "2026",
+    "place": "仙台国際センター",
+    "placeJa": "仙台国際センター",
+    "isInvited": false
+  },
+  {
     "id": "presentation-4",
     "title": "Development of a direct imaging method of dislocation charges in GaN",
     "titleJa": "Development of a direct imaging method of dislocation charges in GaN",
